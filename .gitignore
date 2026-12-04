@@ -35,3 +35,12 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Python #
+##########
+__pycache__/
+*.py[cod]
+
+# Owner scan databases (contain credential hashes) #
+####################################################
+owner_scans.json
